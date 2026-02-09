@@ -1,0 +1,106 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.course-header{
+    background: linear-gradient(135deg, #6a1777, #8f2e9e);
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+    position: relative;
+}
+
+.course-header h1{
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.course-header p{
+    font-size: 16px;
+    max-width: 600px;
+    margin: auto;
+}
+
+.back-home{
+    position: absolute;
+    top: 20px;
+    left:20px;
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+    background-color:rgba(255,255,255,0.2) ;
+    border-radius: 20px;
+    padding: 6px 14px;
+}
+
+.course-card{
+    background-color: #ffffff;
+    margin: 10px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+.course-card h2{
+    color: #56175f;
+    margin-bottom: 15px;
+}
+
+.course-card p,.course-card li{
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.course-card ul{
+    padding-left: 18px;
+}
+
+.enroll{
+    background: linear-gradient(135deg,  #7c1f8a, #a938bb);
+    color: white;
+    text-align: center;
+}
+
+.enroll button{
+    margin-top: 15px;
+    padding: 12px 28px;
+    border: none;
+    border-radius: 25px;
+    font-weight: bold;
+    font-size: 14px;
+    cursor: pointer;
+    color: #4d1056;
+    background-color: white;
+    transition:  0.3s ease;
+}
+.enroll button:hover {
+  background-color: #fbda1f;
+  color: rgb(0, 0, 0);
+  transform: scale(1.05);
+}
+.simple-footer {
+  background: #dcdcdc;
+  color: rgb(112, 17, 114);
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+}
+
+@media (max-width: 768px) {
+  .course-header h1 {
+    font-size: 28px;
+  }
+
+  .course-header p {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .course-header h1 {
+    font-size: 24px;
+  }
+}

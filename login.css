@@ -1,0 +1,126 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+}
+
+body{
+    min-height: 100vh;
+    background-color:white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.login-page{
+    background-color: aliceblue;
+    width: 90%;
+    max-width: 900px;
+    display: flex;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+.login-info{
+    flex:1 ;
+    background: linear-gradient(135dgb ,#4b0082,#5e17eb);
+    color: #000000;
+    padding: 50px 40px ;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.login-info h1{
+    font-size: 36px;
+    margin-bottom: 15px;
+
+}
+
+.login-info p{
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.login-box{
+    flex: 1;
+    padding:50px 40px;
+}
+
+.login-box h2{
+    font-size: 28px;
+    color: black;
+    margin-bottom: 30px;
+    text-align: center;
+}
+ form lable{
+    display: block;
+    margin-bottom: 6px;
+    font-size: 14px;
+    color: #000000;
+    font-weight: bold;
+ }
+
+ form input {
+    width: 100%;
+    padding: 10px 12px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+    border:1px solid #ccc;
+    font-size: 14px;
+
+ }
+
+ form input:focus {
+  outline: none;
+  border-color:#9824a5;
+  box-shadow: 0 0 5px rgba(94, 23, 235, 0.4);
+}
+
+button{
+    width: 100%;
+    padding: 10px ;
+    background-color: #9824a5;
+    color:white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3 ease;
+}
+button a{
+    color: white;
+    text-decoration: none;
+}
+ button:hover{
+    background-color:rgb(144, 25, 154);
+ }
+.text{
+    margin-top: 20px;
+    text-align: center;
+    font-size: 14px;
+}
+.text a{
+    color:#4b0082;
+    text-decoration: none;
+    font-weight: 500;
+}
+.text a:hover{
+    text-decoration: underline;
+}
+@media (max-width: 768px) {
+  .login-page {
+    flex-direction: column;
+  }
+
+  .login-info {
+    text-align: center;
+    padding: 40px 25px;
+  }
+
+  .login-box {
+    padding: 40px 25px;
+  }
+}

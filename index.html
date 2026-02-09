@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DevAcademy | Learning App</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            DevAcademy
+        </div>
+      <nav class="nav">
+        <ul>
+          <li><a href="#Home">Home</a></li>
+          <li><a href="#course">Courses</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="login"><a href="login.html">login</a></button>
+    </header>
+    
+    <section class="hero">
+      <div class="hero-content">
+        <h1>India’s Most Loved Learning App</h1>
+        <p>Interactive video lessons for better understanding and faster learning</p>
+        <button class="cta-btn">Book a free class</button>
+      </div>
+      
+      <div class="hero-image">
+        <img src="images/it3.jpg" alt="Learning illustration ">
+      </div>
+    </section>
+
+    <section class="courses" id="course">
+  <div class="container">
+    <h1 class=" text text-right text-dark mb-4 "><strong><i class="fas fa-book"></i> Our Courses</strong></h1>
+
+    <div class="row g-4">
+      
+      
+      <div class="col-lg-3 col-md-4 col-sm-6 ">
+        <div class="card h-100 shadow">
+          <img src="images/wd2.jpg" class="card-img-top" alt="Class 4-6">
+          <div class="card-body text-center">
+            <h5 class="card-title text-uppercase"><strong>Web development</strong></h5>
+            <p class="card-text text-dark">HTML,CSS AND JS </p>
+            <a href="wd.html" class="btn btn-outline-dark">View Course</a><hr>
+            <button class="added" onclick="addToCart()">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="col-lg-3 col-md-4 col-sm-6">
+        <div class="card h-100 shadow">
+          <img src="images/data.jpg" class="card-img-top" alt="Class 9-10">
+          <div class="card-body text-center">
+            <h5 class="card-title text-uppercase"><strong>data analyst</strong></h5>
+            <p class="card-text">SQL,TABELU,DATA VISULIZATION </p>
+            <a href="data.html" class="btn btn-outline-dark">View Course</a><hr>
+            <button class="added" onclick="addToCart()">Add to Cart</button>
+
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="col-lg-3 col-md-4 col-sm-6">
+        <div class="card h-100 shadow">
+          <img src="images/st.jpg" class="card-img-top" alt="JEE">
+          <div class="card-body text-center">
+            <h5 class="card-title text-uppercase"><STRONG>software engineering </STRONG></h5>
+            <p class="card-text">DBMS,DSA,OPPs</p>
+            <a href="st.html" class="btn btn-outline-dark">View Course</a><hr>
+            <button  class="added"onclick="addToCart()">Add to Cart</button>
+
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="col-lg-3 col-md-4 col-sm-6">
+        <div class="card h-100 shadow">
+          <img src="images/ai.jpg" class="card-img-top" alt="NEET">
+          <div class="card-body text-center">
+            <h5 class="card-title text-uppercase"><strong>AI/ML</strong></h5>
+            <p class="card-text">Data processing, model training</p>
+            <a href="ai.html" class="btn btn-outline-dark">View Course</a><hr>
+            <button class="added" onclick="addToCart()">Add to Cart</button>
+
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+  <section class="about" id="about">
+  <h2>About the Learning Platform</h2>
+
+  <div class="about-container">
+
+    <div class="about-card">
+      <div class="about-icon">📘</div>
+      <h3>What is DevAcademy?</h3>
+      <p>
+        DevAcademy is a digital learning platform designed to help students
+        understand concepts through interactive video lessons, visual
+        explanations, and structured learning paths.
+      </p>
+    </div>
+
+    <div class="about-card">
+      <div class="about-icon">💡</div>
+      <h3>Why choose DevAcademy?</h3>
+      <p>
+        The DevAcademy focuses on concept clarity, personalized practice,
+        and continuous assessment to help students learn faster and
+        perform better in exams.
+      </p>
+    </div>
+
+    <div class="about-card">
+      <div class="about-icon">🌍</div>
+      <h3>Trusted & Recognized</h3>
+      <p>
+        Used by millions of learners across India, the platform follows
+        modern education standards and is guided by experienced teachers
+        and subject experts.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <h2>Contact Us</h2>
+  <p class="contact-subtitle">
+    Have questions or need help? Reach out to us — we’re here to help you learn better.
+  </p>
+
+  <form class="contact-form">
+    <div class="form-group">
+      <input type="text" placeholder="Your Name" required>
+    </div>
+
+    <div class="form-group">
+      <input type="email" placeholder="Your Email" required>
+    </div>
+
+    <div class="form-group">
+      <textarea placeholder="Your Message" rows="4" required></textarea>
+    </div>
+
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<footer class="footer">
+  <div class="footer-container">
+
+    <div class="footer-box">
+      <h3>DevAcademy</h3>
+      <p>
+        India’s most loved learning platform offering personalized
+        learning experiences for students across all grades.
+      </p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 DevAcademy. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+  function addToCart() {
+    alert("🛒 Course added to cart successfully!");
+  }
+</script>
+
+</body>
+</html>
